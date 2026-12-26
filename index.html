@@ -286,7 +286,14 @@ details p{max-width:590px;color:var(--muted);font-size:12px;line-height:1.8;marg
  .scroll-candy-bar{transition:none}
 }
 
+.wordmark{margin-right:auto}
+.lang-switch{display:flex;flex-shrink:0;border:1px solid var(--line);font-size:10px;font-weight:800;letter-spacing:.1em;line-height:1}
+.lang-switch a{padding:9px 8px;color:var(--plum)}
+.lang-switch a[aria-current]{background:var(--plum);color:var(--white)}
+@media(max-width:700px){.hero-art{flex-direction:column}}
 </style>
+<link rel="alternate" hreflang="en" href="https://dimzon.ru/candy_english/">
+<link rel="alternate" hreflang="ru" href="https://dimzon.ru/ru/candy_english/">
 </head>
 <body>
 
@@ -309,6 +316,8 @@ details p{max-width:590px;color:var(--muted);font-size:12px;line-height:1.8;marg
       <a href="#method">Method</a>
       <a class="nav-cta" href="#course">Discover the course</a>
     </nav>
+<div class="lang-switch" role="group" aria-label="Language"><a href="/candy_english/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ru/candy_english/" hreflang="ru" lang="ru">RU</a></div>
+
   </div>
 </header>
 <main>
